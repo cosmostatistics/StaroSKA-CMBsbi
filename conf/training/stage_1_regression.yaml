@@ -1,0 +1,14 @@
+network: summary #inference, summary or joint
+epochs: 300
+batch_size: 256
+virtual_batch_size: 256
+resume_ckpt: null
+restart_optimizer: False
+num_workers: 4
+lr: 5e-4
+weight_decay: 0
+scheduler: CosineAnnealing
+scheduler_params:
+  T_0: ${..epochs}
+  T_mult: 1
+  eta_min: 0.000001

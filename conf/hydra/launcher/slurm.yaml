@@ -1,0 +1,20 @@
+defaults:
+  - submitit_slurm
+  
+_target_: hydra_plugins.hydra_submitit_launcher.submitit_launcher.SlurmLauncher
+
+submitit_folder: ${hydra.sweep.dir}/.submitit/%j
+
+partition: a30
+timeout_min: 2400      # 40 h
+gres: gpu:1
+cpus_per_task: 4
+mem_per_cpu: 64G
+additional_parameters:
+  chdir: /remote/gpu07/schosser/Inflation21cmSBI
+  error: submits/std_${hydra.launcher.partition}.txt
+
+# --- environment / modules -----------------------------------------------
+setup:
+  - source venv/bin/activate           # activate the project venv
+# --------------------------------------------------------------------------

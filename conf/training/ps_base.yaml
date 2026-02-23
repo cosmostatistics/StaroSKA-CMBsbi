@@ -1,0 +1,10 @@
+network: inference #inference, summary or joint
+epochs: 800
+batch_size: 1024
+num_workers: 2
+lr: 0.0005
+weight_decay: 0
+scheduler: StepLR
+scheduler_params:
+  gamma: 1
+  step_size: ${training.epochs}

@@ -1,0 +1,13 @@
+epoch: ???
+network: ???
+plots:
+ regression: False
+ calibration: True
+ rank_statistics: True
+ cal_error: True
+ mutual_info: True
+ tarp: True
+ corner:
+  fiducial: default
+  n_plots: 1
+  prior: True

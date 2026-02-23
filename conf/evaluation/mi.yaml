@@ -1,0 +1,5 @@
+epoch: ???
+network: ???
+plots:
+ mutual_info: True
+

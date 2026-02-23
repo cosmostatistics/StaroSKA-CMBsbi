@@ -1,0 +1,11 @@
+network: inference #inference, summary or joint
+epochs: 1000
+batch_size: 256
+num_workers: 2
+lr: 0.001
+weight_decay: 0
+resume_ckpt: ???
+scheduler: StepLR
+scheduler_params:
+  gamma: 1
+  step_size: 1000

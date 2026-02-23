@@ -1,0 +1,31 @@
+_target_: inflation21.model.vit.ViT      
+
+in_shape: [1, 70, 70, 1000]
+summary_dim: 9
+patch_shape: [5, 5, 50]
+hidden_dim: 48
+depth: 4
+num_heads: 4
+mlp_ratio: 2.0
+attn_drop: 0.
+proj_drop: 0.
+mlp_drop: 0.
+learn_pos_encoding: true
+out_act: sigmoid
+checkpoint_grads: false
+
+# -- optional head -----------------------------------------------------
+use_head: true
+head:
+  _target_: inflation21.model.mlp.MLP
+  cfg:
+    units:
+      - ${summary_net.hidden_dim}     
+      - ${summary_net.hidden_dim}
+      - ${summary_net.summary_dim}
+    act: relu
+    out_act: ${summary_net.out_act}
+    drop: ${summary_net.mlp_drop}
+# ----------------------------------------------------------------------
+
+

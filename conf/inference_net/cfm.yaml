@@ -1,0 +1,7 @@
+_target_: inflation21.model.cfm.ConditionalCFM
+n_dim: 9
+summary_dim: 9
+n_layers: 6
+hidden_dim: 256
+alpha: 0
+p_drop: 0.0

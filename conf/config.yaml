@@ -1,0 +1,27 @@
+defaults:
+  - _self_
+  - summary_net: cnn
+  - inference: cfm
+  - training: joint
+  - simulation: sampling
+  - evaluation: everything
+  - data: all
+
+mode: treval
+name: fallback
+
+hydra:
+  run:
+    dir: outputs/${now:%Y-%m-%d}/${name}_${now:%H-%M-%S}
+  job:
+    name: ${mode}
+    chdir: True
+    env_set:
+      HYDRA_FULL_ERROR: "1"
+  sweep:
+    dir: outputs/${now:%Y-%m-%d}/${name}_${now:%H-%M-%S}
+
+    # set error handling
+  
+  
+  

@@ -1,0 +1,3 @@
+_target_: inflation21.model.cnn.ConvNet3D
+summary_dim: 9
+downsample: ${data.downsample}

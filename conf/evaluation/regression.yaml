@@ -1,0 +1,8 @@
+epoch: summary
+network: ???
+plots:
+ regression: True
+ calibration: False
+ rank_statistics: False
+ cal_error: False
+ 

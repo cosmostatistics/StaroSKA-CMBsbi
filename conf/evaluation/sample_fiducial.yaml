@@ -1,0 +1,7 @@
+epoch: ???
+network: ???
+plots:
+ corner:
+  fiducial: default
+  n_plots: 1
+  prior: True

@@ -1,0 +1,57 @@
+class_setup:
+  Pk_ini_type: inflation_V
+  potential: starobinsky_inflation
+  output: "mPk, tCl, pCl, lCl" 
+  modes: "s,t"
+  lensing: "yes"
+  l_max_scalars: 3000
+
+  N_ur: 2.0328
+  N_ncdm: 1
+  m_ncdm: 0.06
+  T_ncdm: 0.71611
+
+  "sBBN file": /remote/pi102c/schosser/class_public/external/bbn/sBBN.dat
+
+  k_pivot: 0.05
+
+  P_k_max_h/Mpc: 1e3
+  log_k_min: -4.9
+  log_k_max: 3
+  n_k: 1000
+
+
+class_cosmo:
+  Omega_b: 0.04829200
+  Omega_cdm: 0.2538261
+  h: 0.6818643
+  tau_reio: 0.1258291
+  V_0: 1.083881e-5
+  N_star: 67.20201
+
+twone_params:
+  user:
+    HII_DIM: 70
+    BOX_LEN: 200
+    POWER_SPECTRUM: 6
+    USE_INTERPOLATION_TABLES: true
+    PERTURB_ON_HIGH_RES: true
+  redshifts:
+    MIN: 5
+    MAX: 35
+    DELTA: 0.03006
+  flag_otions:
+    USE_TS_FLUCT: true
+    INHOMO_RECO: true
+  astro:
+    HII_EFF_FACTOR: 118
+    ION_Tvir_MIN: 4.2
+    L_X: 40
+    NU_X_THRESH: 500
+    
+run_params:
+  save_dir: ../../../data
+  save_dir_noise: ../../../data_noise
+  n_samples: 0
+  noise_level: opt
+
